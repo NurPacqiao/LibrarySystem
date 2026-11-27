@@ -46,7 +46,7 @@ _(Registering a new account creates a user with standard permissions who cannot 
 
 ## 🛠 Technologies
 
-- **Backend:** .NET 8.0 (ASP.NET Core MVC)
+- **Backend:** .NET 7 (ASP.NET Core MVC)
 - **Database:** SQLite (Entity Framework Core)
 - **Frontend:** Razor Views, Bootstrap 5, CSS3
 - **Tools:** Visual Studio Code, Git
